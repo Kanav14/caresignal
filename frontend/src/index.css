@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #0f1117;
+  color: #e8e8e8;
+  min-height: 100vh;
+}
+
+:root {
+  --green: #1D9E75;
+  --green-dark: #0F6E56;
+  --red: #E24B4A;
+  --amber: #BA7517;
+  --surface: #1a1d27;
+  --border: rgba(255,255,255,0.08);
+  --text-muted: #888;
+}
